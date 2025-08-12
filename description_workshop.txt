@@ -1,0 +1,13 @@
+This description will show up on the steam page, check out https://steamcommunity.com/comment/Guide/formattinghelp
+
+This mod was created to prove a point about "True Melee." The incessant discourse just about drove me mad, "True Melee" this, "True Melee" that, and ain't no one got a clue what it is they ACTUALLY want. Eventually it came to a head, whereby I decided enough was enough, and created this mod.
+This mod, I have created to rid us all of this disagreement. There is no subjectivity present, excepting HOW you play the game -- as it should be.
+
+In an ironic twist, I've had to include config for this mod, lest I offend the entire Terraria playerbase in providing only one definition. These options have been laid out below, in order of increasing restriction.
+1. [DISTANCE] Melee projectiles exceeding 10 tiles' distance from player deal no damage
+2. [ANCHOR] Melee projectiles that do not overlap with the player deal no damage
+3. [ITEM] Melee weapons that don't use item hitbox ('Terraria.Item.noMelee') deal no damage
+4. [WIZARDRY] Melee weapons that spawn projectiles ON USE, don't
+5. [PROJECTILE] Melee projectiles that would be spawned, aren't
+
+If, somehow, you've come upon yourself to find you disagree with how something is applied, go write an angry comment about it somewhere. It'll accomplish nothing of course, there is no room for disagreement, after all. But maybe it'll help you feel better.
