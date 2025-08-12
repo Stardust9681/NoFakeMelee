@@ -1,0 +1,28 @@
+Mods: {
+	NoFakeMelee: {
+		Configs: {
+			TrueMeleeConfig: {
+				DisplayName: True Melee Config
+
+				FakeMelee: {
+					Label: Fake Melee
+					Tooltip: ""
+				}
+
+				Cumulative: {
+					Label: Cumulative
+					Tooltip: ""
+				}
+			}
+
+			TrueMeleeType: {
+				Tooltip: ""
+				Distance.Label: Distance
+				Anchor.Label: Anchor
+				Item.Label: Item
+				Wizardry.Label: Wizardry
+				Projectile.Label: Projectile
+			}
+		}
+	}
+}

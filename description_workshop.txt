@@ -1,13 +1,35 @@
-This description will show up on the steam page, check out https://steamcommunity.com/comment/Guide/formattinghelp
+[h2]This mod was created to prove a point about "True Melee."[/h2]
+Please read the disclaimer provided at the bottom before playing!
+The incessant discourse just about drove me mad, "True Melee" this, "True Melee" that, and ain't no one got a clue what it is they ACTUALLY want. Eventually it came to a head, whereby I decided enough was enough, and created this mod.
+This mod restricts players' ability to deal damage, [i]specifically[/i] with melee weapons. That is all.
 
-This mod was created to prove a point about "True Melee." The incessant discourse just about drove me mad, "True Melee" this, "True Melee" that, and ain't no one got a clue what it is they ACTUALLY want. Eventually it came to a head, whereby I decided enough was enough, and created this mod.
-This mod, I have created to rid us all of this disagreement. There is no subjectivity present, excepting HOW you play the game -- as it should be.
+[u]TO BE CLEAR[/u]:
+[h3]What This Mod Does Not Do[/h3]
+[list]
+    [*]Add new content
+    [*]Add new mechanics
+    [*]Add quality of life
+    [*]Perform any sort of balancing
+    [*]Really anything meaningful at all
+[/list]
+[h3]What This Mod DOES Do[/h3]
+[list]
+    [*]Restrict melee damage to [i]only[/i] your definition of "True Melee"
+[/list]
 
-In an ironic twist, I've had to include config for this mod, lest I offend the entire Terraria playerbase in providing only one definition. These options have been laid out below, in order of increasing restriction.
-1. [DISTANCE] Melee projectiles exceeding 10 tiles' distance from player deal no damage
-2. [ANCHOR] Melee projectiles that do not overlap with the player deal no damage
-3. [ITEM] Melee weapons that don't use item hitbox ('Terraria.Item.noMelee') deal no damage
-4. [WIZARDRY] Melee weapons that spawn projectiles ON USE, don't
-5. [PROJECTILE] Melee projectiles that would be spawned, aren't
+In an ironic twist, I've had to include config for this mod, lest I offend the entire Terraria playerbase in providing Terraria's only definition of the concept. These options have been laid out below, in order of increasing restriction:
+[olist]
+    [*](DISTANCE) Melee projectiles exceeding 10 tiles' distance from player deal no damage
+    [*](ANCHOR) Melee projectiles that do not overlap with the player deal no damage
+    [*](ITEM) Melee weapons that don't use item hitbox ('Terraria.Item.noMelee') deal no damage
+    [*](WIZARDRY) Melee weapons that spawn projectiles ON USE, don't
+    [*](PROJECTILE) Melee projectiles that would be spawned, aren't
+[/olist]
+You can also toggle the "cumulative" option, if you would prefer to see each of these effects applied individually (even if, generally speaking, they happen to encompass each other)
+[hr][/hr]
+This mod's source is publicly available at [url="https://github.com/Stardust9681/NoFakeMelee"]Github-dot-com[/url]. I have attempted to make the source as legible as possible, such that even a layman might be able to follow along.
 
-If, somehow, you've come upon yourself to find you disagree with how something is applied, go write an angry comment about it somewhere. It'll accomplish nothing of course, there is no room for disagreement, after all. But maybe it'll help you feel better.
+[h3]Disclaimer[/h3]
+This is NOT a mod I intend to be played seriously. While it does not quite cross the line of being a [i]joke[/i] mod, for many intents and purposes, please consider it as such.
+Additionally, if your favourite weapon doesn't deal damage, where you think it should, that is not a failing of the mod, but rather, an intentional consequence thereof.
+Finally, I don't recommend using this for multiplayer. Nothing has been tested (I do not intend to test anything), and the config is set to server side (which means it will affect all players, and not just yourself, restricting your friends' playstyles as well).
